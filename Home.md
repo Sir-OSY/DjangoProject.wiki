@@ -8,7 +8,7 @@ As you may have already guessed, this project's aim is to represent the possibil
 * **Displaying of posts**:
 Everyone can see posted posts (sounds weird). 
 * **System of authentication**:
-On this site all can see a list of posts and every post separately, but not all can interact with them, only authenticated person can. But, unfortunately, because this project was designed as diary-type for only one person, so that there is no need for this. So that we have log in and log out functions. So, all functions below will be described only for authorized user. 
+On this site all can see a list of posts and every post separately, but not all can interact with them, only authenticated person can. But, unfortunately, because this project was designed as diary-type for only one person, so that there is no need for registration. So that we have log in and log out functions. So, all functions below will be described only for authorized user. 
 * **Creating new posts**:
 Authenticated user can create new posts. 
 * **Editing published posts**: 
