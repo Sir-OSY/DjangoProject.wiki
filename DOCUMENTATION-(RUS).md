@@ -1,6 +1,6 @@
 # DjangoProject 
 ***
-   **[[Documentation in english|DOCUMENTATION]]**
+   **[[ENGLISH|DOCUMENTATION]]**
 ***
 Привет и добро пожаловать на борт корабля по имени "DjangoProject"! 
 Это всего лишь учебный проект. Ничего особенно выдающегося в нём нет. 
