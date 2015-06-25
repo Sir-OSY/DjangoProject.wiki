@@ -19,15 +19,15 @@ Authenticated user can delete published posts.
 ## Project structure: 
 Django Project consists of "mysite" project, which includes:
 * **manage.py**: 
-command-line utility that lets you interact with this Django project in various ways.
+command-line utility that lets you interact with this Django project.
 * **mysite/**: 
-actual Python package for project
+actual Python package for project.
 * **mysite/settings.py**: 
-configuration for project
+configuration for project.
 * **mysite/urls.py**: 
-URL declarations for project
+URL declarations for project.
 * **\_\_init\_\_.py**:
-empty file that tells Python that this directory is a Python package
+empty file that tells Python that this directory is a Python package.
 * **blog/**:
 only application in this project.  
 * **blog/models.py**:
