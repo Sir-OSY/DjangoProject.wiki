@@ -67,7 +67,7 @@ method which returns string with a title, for better representation of the objec
 Now, let's take a look at existing views: 
 
 * **post_list**:
-creates var for queryset of published posts sorted by publish_date (new is on top) to use in template.
+creates var for queryset of published posts sorted by published_date (new is on top) to use in template.
 * **post_detail**:
 gets the object by primary key (pk) or return 404 error.
 
