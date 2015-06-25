@@ -97,11 +97,11 @@ displays separate post.
 * **post_draft_list**:
 displays draft posts (without published date).
 * **post_edit**:
-contains form for editing the post
+contains form for editing the post.
 * **post_list**:
-displays all posts
+displays all posts.
 * **login**:
-contains login form
+contains login form.
 
 ###CSS:
 As for css, I used (replace "_com" with ".com"):
