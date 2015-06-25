@@ -46,7 +46,7 @@ It's defined in "models.py".
 
 It has 5 field:
 * **author**: 
-connects with another models.
+connects with another models (builtin User).
 * **title**:
 text with limited numbers of characters.
 * **text**:
